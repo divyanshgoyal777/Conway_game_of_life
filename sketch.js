@@ -94,19 +94,6 @@ const setup = function () {
 
     createGosperGliderGun(grid, 10, 5);
 
-    // grid.matrix = [
-    //     [false, false, false, false, false, false, false, false, false, false],
-    //     [false, false, false, false, false, false, false, false, false, false],
-    //     [false, false, true, false, false, false, false, false, false, false],
-    //     [false, false, false, true, false, false, false, false, false, false],
-    //     [false, true, true, true, false, false, false, false, false, false],
-    //     [false, false, false, false, false, false, false, false, false, false],
-    //     [false, false, false, false, false, false, false, false, false, false],
-    //     [false, false, false, false, false, false, false, false, false, false],
-    //     [false, false, false, false, false, false, false, false, false, false],
-    //     [false, false, false, false, false, false, false, false, false, false]
-    // ];
-
     return { screen, grid, gap: 0.08, currentTime: 0, generation: 0, status: true };
 };
 
